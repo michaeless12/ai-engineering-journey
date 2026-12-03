@@ -9,7 +9,7 @@ Documenting my path from designer and brand strategist to AI engineer. Goal: lan
 
 ## Projects
 - **Essien's Kitchen (Ada):** AI ordering assistant for a Lagos restaurant. [Live demo](https://ipulmptqhsng372beg2pcl.streamlit.app/) | [Code](https://github.com/michaeless12/essien-kitchen-bot-)
-- **Week 4 RAG app:** document Q&A with embeddings and a Streamlit interface. [Code](add your link)
+- **Week 4 RAG app:** document Q&A with embeddings and a Streamlit interface. [Code](https://github.com/michaeless12/week-04-rag)
 
 ## Files
 - `log.md`: daily log of what I did, learned and fixed
