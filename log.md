@@ -30,3 +30,27 @@ Hours: [about 60 total since October]
 - CS50P Lecture 0
 - Replace placeholder prices and calories in Ada
 - Run the test table on the live app
+## Dec 4, 2026
+Hours: [2] (CS50P only)
+
+**Did**
+- Started CS50P Lecture 0, first 12 minutes: https://cs50.harvard.edu/python
+- Learned what a CLI (command-line interface) is.
+
+**Learned (in my own words)**
+- Python is the language. The Python interpreter is the program that reads my code and runs it. VS Code is only the editor where I write it.
+- A function is an action Python already knows how to do, like print.
+- An argument is the input I give a function, like the text inside print("hello").
+- A side effect is something a function does besides returning a value. print shows text on the screen, which is a side effect.
+- A bug is a mistake in code. Debugging is finding and fixing it.
+- A CLI is a text window where I type commands to control the computer. The terminal in VS Code is the same thing.
+
+**Broke / fixed**
+- I thought VS Code interprets the code. It doesn't. The Python interpreter runs it, and VS Code is the editor.
+- I mixed up "code cell" (a Jupyter notebook term) with VS Code.
+- Some of the first part was review from my class, so I'm testing myself with Problem Set 0 instead of watching everything.
+
+**Tomorrow**
+- Finish Lecture 0 and do the 5-minute self-test.
+- Start Problem Set 0.
+- After 9am: replace Ada's placeholder prices and calories, and run the README test table.
