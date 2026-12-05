@@ -59,9 +59,11 @@ Hours:[0.5]
 
 **Did**
 - CS50P Lecture 0, first 30 minutes done (up to named parameters)
+ **Learned**
+ - Bugs are mistakes in code. Finding and fixing them is debugging
+ - A return value is what a function hands back to the code that called it. input() returns what the user typed
+ - A variable is a name that stores a value, like name = input("What's your name)
+ - Comments start with # and explain what the code does. Python ignores them, and I use them as a to-do-list
 
-  **Learned**
-  - Bugs are mistakes in code. Finding and fixing them is debugging
-  - A return value is what a function hands back to the code that called it. input() returns what the user typed
-  - A variable is a name that stores a value, like name = input("What's your name)
-  - Comments start with # and explain what the code does. Python ignores them, and I use them as a to-do-list
+ - **Tomorrow**
+ - Finish the rest of lecture 0 first, then the 5-minute self test, then Problem Set 0
