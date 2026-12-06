@@ -67,3 +67,25 @@ Hours:[0.5]
 
  - **Tomorrow**
  - Finish the rest of lecture 0 first, then the 5-minute self test, then Problem Set 0
+ - ## Dec 6, 2026
+Hours: [1] (CS50P, from the written notes)
+
+**Did**
+- Read the Lecture 0 notes on variables: https://cs50.harvard.edu/python/notes/0
+- Wrote my first program with input, a variable and print, and ran it from the VS Code terminal with python hello.py.
+- Fixed a TypeError in a class notebook: 'list' object is not callable.
+
+**Learned (in my own words)**
+- A variable is a labeled box. name = input("...") stores what the user types in the box called name.
+- Quotes mean plain text, and no quotes means look inside the box. print("name") prints the word name, and print(name) prints what's stored in it.
+- To run a file I type python hello.py. Typing hello.py alone gives an error.
+- The error 'list' object is not callable means I used a list like a function. I read the last line of the error first, then the arrow that shows where it broke.
+
+**Broke / fixed**
+- I typed hello.py without python in front of it, and PowerShell didn't recognise it.
+- When the program asked for my name, I typed python hello.py, so it printed that back. The variable stores whatever the user types.
+
+**Tomorrow**
+- Keep reading the Lecture 0 notes from where the Variables section ends.
+- Do Problem Set 0.
+- After 9am: Ada's real prices and the README test table.
