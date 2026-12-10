@@ -89,3 +89,39 @@ Hours: [1] (CS50P, from the written notes)
 - Keep reading the Lecture 0 notes from where the Variables section ends.
 - Do Problem Set 0.
 - After 9am: Ada's real prices and the README test table.
+
+- ## Dec 7, 2026
+Hours: [0.5] (CS50P notes)
+- Read more of the Lecture 0 notes on variables.
+
+- ## Dec 8-9, 2026
+Hours: 0. Power and internet problems.
+
+## Dec 10, 2026
+Hours: 1 (CS50P, Lecture 0 notes)
+
+**Did**
+- Continued reading the CS50P Lecture 0 notes on variables and functions.
+- Practised using `input()` to collect user input and store it in variables.
+- Explored different ways of using `print()` with string concatenation (`+`) and multiple arguments (`, `).
+- Learned how to control line breaks using the `end` parameter in `print()`.
+
+**Learned (in my own words)**
+- A string (`str`) is a sequence of text characters.
+- Functions can accept arguments that influence how they behave.
+- Using `+` joins strings together before printing, while commas pass separate arguments to `print()`.
+- `print()` uses a space as the default separator between multiple arguments.
+- By default, `print()` ends with `\n`, which creates a new line.
+- The `end` parameter allows me to change what happens after printing. For example, `end=""` prevents an automatic line break.
+- A parameter is a variable defined by a function, while an argument is the actual value passed to it.
+- Comments begin with `#` and are ignored by Python when executing code.
+
+**Broke / fixed**
+- Initially struggled to understand the difference between using `+` and commas in `print()`. Resolved this by comparing how both approaches work internally.
+- Noticed a small inconsistency in the Harvard notes: `print("hello,", end="")` produces `hello,David`, not `hello, David`. A space must be included explicitly.
+
+**Tomorrow**
+- Continue reading the CS50P Lecture 0 notes.
+- Practise using `print()` with different arguments and separators.
+- Continue working towards Problem Set 0.
+
