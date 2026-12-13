@@ -163,5 +163,27 @@ Hours: [0.2] (CS50P notes, morning session)
 
 **Learned (reword in my own words)**
 - An f-string starts with `f` and lets me put a variable inside curly braces, like `print(f"hello, {name}")`.
-  
+
+  ## Dec 13, 2026
+Hours: [1.5] (CS50P)
+
+**Did**
+- Compared `print("hello,", name, "!")` with `print(f"hello, {name}!")`.
+- Wrote a program that cleans a name with `strip()` and `title()` and prints it with an f-string.
+- Fixed a SyntaxError caused by a stray dot after `title()`.
+
+**Learned (in my own words)**
+- `print` with commas puts a space between every piece. An f-string prints exactly what I write, with the variable dropped into the curly braces.
+- `strip()` only removes spaces at the start and end of the text it's attached to. I attach it to the variable, not to a finished sentence.
+- Methods chain left to right with dots, like `name.strip().title()`, and there's no dot at the end.
+- A terminal runs a whole `.py` file from top to bottom and starts fresh each time. A notebook cell runs one chunk and remembers variables between cells.
+- To read an error, I check the last line for the type, then the line above for where it broke. The `^` marks the spot.
+
+**Broke / fixed**
+- A stray dot after `title()` caused a SyntaxError. I removed it.
+- `strip()` did nothing when I attached it to the whole greeting, because the extra spaces weren't at its ends. I cleaned the name first and it worked.
+
+**Tomorrow**
+- Integers, floats and `round`, then defining my own functions with `def`, parameters and `return`.
+- After 9am: 30 minutes on Ada, replacing the placeholder prices and running 4 or 5 rows of the test table.
 
