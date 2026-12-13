@@ -125,3 +125,43 @@ Hours: 1 (CS50P, Lecture 0 notes)
 - Practise using `print()` with different arguments and separators.
 - Continue working towards Problem Set 0.
 
+- ## Dec 11, 2026
+Hours: [1] (CS50P, Lecture 0 notes; written the next day)
+
+**Did**
+- Continued reading the CS50P Lecture 0 notes on strings and quotation marks.
+- Practised identifying valid and invalid ways of writing strings containing quotation marks.
+- Explored how Python handles single and double quotation marks inside strings.
+- Worked through examples involving escape characters.
+
+**Learned (in my own words)**
+- A string (`str`) is a sequence of text characters.
+- Python allows both single (`' '`) and double (`" "`) quotation marks to define strings.
+- Different types of quotation marks can coexist inside a string. For example, `"I'm learning Python"` works because the apostrophe doesn't interfere with the double quotation marks.
+- Using the same type of quotation mark inside a string can cause a SyntaxError if Python mistakes it for the end of the string.
+- Escape characters use a backslash (`\`) to change how Python interprets certain characters.
+- `\"` allows me to include double quotation marks inside a double-quoted string.
+- `\'` allows me to include single quotation marks inside a single-quoted string.
+- `\\` represents a literal backslash inside a string.
+- The choice of quotation marks and proper use of escape characters helps Python identify where strings begin and end.
+
+**Broke / fixed**
+- Initially struggled to understand why quotation marks inside strings cause SyntaxErrors.
+- Clarified that Python interprets matching, unescaped quotation marks as the end of a string.
+- Practised identifying when to switch quotation styles and when to use escape characters.
+
+**Tomorrow**
+- Continue reading the CS50P Lecture 0 notes.
+- Practise writing strings containing quotation marks.
+- Continue working towards Problem Set 0.
+
+- ## Dec 12, 2026
+Hours: [0.2] (CS50P notes, morning session)
+
+**Did**
+- Continued the Lecture 0 notes: f-strings and the "More on Strings" section.
+
+**Learned (reword in my own words)**
+- An f-string starts with `f` and lets me put a variable inside curly braces, like `print(f"hello, {name}")`.
+  
+
