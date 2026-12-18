@@ -185,5 +185,35 @@ Hours: [1.5] (CS50P)
 
 **Tomorrow**
 - Integers, floats and `round`, then defining my own functions with `def`, parameters and `return`.
-- After 9am: 30 minutes on Ada, replacing the placeholder prices and running 4 or 5 rows of the test table.
+- After 9am: 30 minutes on Ada, replacing the placeholder prices and running 4 or 5 rows of the test table
+
+## Dec 14-17, 2026
+Hours: 0. due to power and internet problems
+
+## Dec 18, 2026
+Hours: [1] (CS50P, Lecture 0)
+
+**Did**
+- Continued studying CS50P Lecture 0.
+- Started learning about integers (`int`) and mathematical operators.
+- Explored the modulo (`%`) operator.
+- Created an interactive calculator using `input()`.
+- Practised running Python programs from the terminal.
+
+**Learned (in my own words)**
+- Python uses `int` to represent integers.
+- The modulo operator `%` gives the remainder after division.
+- `input()` receives user input as a string, even when the input looks like a number.
+- Started understanding how Python executes code and receives input through the terminal.
+
+**Broke / fixed**
+- Initially confused the code written in VS Code with the input expected in the terminal.
+- Fixed the confusion and successfully ran my interactive calculator.
+
+**Tomorrow**
+- Continue CS50P Lecture 0.
+- Study type conversion and floats.
+- Practise the concepts covered so far.
+
+
 
