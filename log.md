@@ -215,5 +215,35 @@ Hours: [1] (CS50P, Lecture 0)
 - Study type conversion and floats.
 - Practise the concepts covered so far.
 
+## Dec 19, 2026
+Hours: [1.2] (CS50P, Lecture 0; written the next day)
+
+**Did**
+- Continued Harvard CS50P Lecture 0.
+- Worked through Readability Wins.
+- Studied floats and how to handle decimal numbers.
+- Practised rounding numbers with `round()`.
+- Learned how to format numbers using f-strings, including thousands separators and decimal places.
+- Started learning how to define and call functions using `def`.
+
+**Learned (in my own words)**
+- Meaningful variable names make code easier to understand. `first_number` is more descriptive than `x`.
+- Floats allow Python to work with decimal numbers, unlike integers, which represent whole numbers.
+- `round()` can round numerical values, while f-string formatting controls how numbers are displayed.
+- `.2f` displays exactly two decimal places.
+- Python functions allow us to create reusable blocks of code.
+- Defining a function doesn't execute it. We have to call it.
+- Parameters receive values inside a function, while arguments are the values passed when calling it.
+
+**Broke / fixed**
+- Initially misunderstood what happens when a function is defined but never called.
+- Corrected my understanding of Python's execution order.
+- Still need more practice with function parameters and default values.
+
+**Tomorrow**
+- Continue with default parameters.
+- Learn about `main()` and return values.
+- Complete Lecture 0.
+- Practise the concepts covered so far.
 
 
